@@ -1,0 +1,29 @@
+Flask==3.0.3
+flask-cors==4.0.1
+flask-jwt-extended==4.6.0
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.7
+psycopg2-binary==2.9.9
+python-dotenv==1.0.1
+marshmallow==3.21.3
+gunicorn==22.0.0
+Werkzeug==3.0.3
+
+# Parsing
+pdfplumber==0.11.4
+python-docx==1.1.2
+pdfminer.six==20231228
+PyMuPDF==1.24.9
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# NLP / ML
+spacy==3.7.5
+nltk==3.8.1
+rapidfuzz==3.9.6
+scikit-learn==1.5.1
+pandas==2.2.2
+
+# Export
+openpyxl==3.1.5
+reportlab==4.2.2

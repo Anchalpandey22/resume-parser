@@ -1,0 +1,24 @@
+Senior Backend Engineer — Platform Team
+
+We are looking for a Senior Backend Engineer to help us build and scale our
+core platform services.
+
+Responsibilities:
+- Design and build REST APIs using Python and Flask
+- Work with PostgreSQL and Redis to model and cache application data
+- Containerize services with Docker and deploy to Kubernetes on AWS
+- Collaborate with frontend engineers building React applications
+- Mentor junior engineers and participate in code reviews
+
+Requirements:
+- 4+ years of professional software engineering experience
+- Strong proficiency in Python and at least one web framework (Flask or Django)
+- Experience with relational databases (PostgreSQL or similar) and SQL
+- Familiarity with Docker, Kubernetes, and cloud platforms (AWS preferred)
+- Comfortable working in an agile team with strong communication skills
+- Bachelor's degree in Computer Science or equivalent experience
+
+Nice to have:
+- Experience with CI/CD pipelines and infrastructure as code (Terraform)
+- Exposure to machine learning or data pipelines
+- Leadership experience mentoring other engineers
