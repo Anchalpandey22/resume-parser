@@ -199,3 +199,5 @@ Core endpoints:
 ## Notes on the parsing approach
 
 Resume parsing uses a hybrid of regex/heuristics (emails, phone numbers, LinkedIn/GitHub links, section detection via common header keywords, date ranges) plus optional spaCy NER for name detection. This is deliberately not a heavyweight ML pipeline — it's fast, has no GPU requirement, and degrades gracefully when optional models aren't installed, while still covering every field in the spec. Real-world resumes vary enormously in formatting, so treat extracted fields as a strong first pass that a recruiter can review and correct on the candidate detail page, not as ground truth.
+#   r e s u m e - p a r s e r  
+ 
